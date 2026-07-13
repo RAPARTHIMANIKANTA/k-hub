@@ -1,0 +1,122 @@
+:root, [data-theme="dark"] {
+  --bg-primary: #0b0c10;
+  --bg-secondary: #13151c;
+  --bg-tertiary: #1f232e;
+  --bg-glass: rgba(19, 21, 28, 0.7);
+  --bg-glass-hover: rgba(31, 35, 46, 0.85);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-hover: rgba(255, 255, 255, 0.16);
+  --text-primary: #f5f6f8;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-color: #6366f1;
+  --accent-color-hover: #4f46e5;
+  --accent-glow: rgba(99, 102, 241, 0.2);
+  --sidebar-width: 280px;
+
+  --success-color: #10b981;
+  --error-color: #f43f5e;
+  --warning-color: #fbbf24;
+
+  --font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-glass: rgba(255, 255, 255, 0.8);
+  --bg-glass-hover: rgba(241, 245, 249, 0.9);
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-color-hover: rgba(0, 0, 0, 0.16);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --accent-color: #4f46e5;
+  --accent-color-hover: #3730a3;
+  --accent-glow: rgba(79, 70, 229, 0.15);
+}
+
+[data-theme="purple"] {
+  --bg-primary: #0d0914;
+  --bg-secondary: #171024;
+  --bg-tertiary: #261b3c;
+  --bg-glass: rgba(23, 16, 36, 0.75);
+  --bg-glass-hover: rgba(38, 27, 60, 0.9);
+  --border-color: rgba(168, 85, 247, 0.15);
+  --border-color-hover: rgba(168, 85, 247, 0.30);
+  --text-primary: #faf5ff;
+  --text-secondary: #c084fc;
+  --text-muted: #7e22ce;
+  --accent-color: #a855f7;
+  --accent-color-hover: #9333ea;
+  --accent-glow: rgba(168, 85, 247, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+/* Scrollbar styles for webkit browsers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: flex;
+  margin: 0;
+}
+
+input,
+textarea,
+button,
+select {
+  font-family: inherit;
+  color: inherit;
+  font-size: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--accent-color-hover);
+}

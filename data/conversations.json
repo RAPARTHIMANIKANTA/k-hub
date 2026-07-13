@@ -1,0 +1,149 @@
+[
+  {
+    "id": "43br3sc9e4amrjh7lvk",
+    "title": "hii",
+    "model": "llama-3.1-8b-instant",
+    "provider": "groq",
+    "systemPrompt": "You are a helpful, friendly AI assistant.",
+    "messages": [
+      {
+        "id": "8qg8nxnv9kcmrjh87n2",
+        "role": "user",
+        "content": "hii",
+        "timestamp": 1783962527150
+      },
+      {
+        "id": "rcj788a42hnmrjh8ano",
+        "role": "assistant",
+        "content": "Hi! How's your day going so far? Is there something I can help you with or would you like to chat about something in particular?",
+        "timestamp": 1783962531060
+      }
+    ],
+    "createdAt": 1783962498944,
+    "updatedAt": 1783962531060
+  },
+  {
+    "id": "dzvg0w5p63mrje5ck0",
+    "title": "how to use react",
+    "model": "llama-3.1-8b-instant",
+    "provider": "groq",
+    "systemPrompt": "You are a helpful, friendly AI assistant.",
+    "messages": [
+      {
+        "id": "jq6nzm09oxmrje9vrl",
+        "role": "user",
+        "content": "how to use react",
+        "timestamp": 1783957566225
+      },
+      {
+        "id": "o9rwa4f9swmrjeaaoh",
+        "role": "user",
+        "content": "how to use react",
+        "timestamp": 1783957585553
+      },
+      {
+        "id": "z4q7uro74amrjeadpj",
+        "role": "assistant",
+        "content": "**Getting Started with React**\n\nReact is a popular JavaScript library for building user interfaces. Here's a step-by-step guide to help you get started:\n\n### 1. Install Node.js and npm\n\nBefore you start with React, make sure you have Node.js and npm (the package manager for Node.js) installed on your machine.\n\n### 2. Create a new React project\n\nRun the following command in your terminal to create a new React project using Create React App:\n```bash\nnpx create-react-app my-app\n```\nThis will create a new directory called `my-app` with the basic setup for a React project.\n\n### 3. Understand the file structure\n\nThe `my-app` directory will have the following structure:\n```bash\nmy-app/\nclient/\npublic/\nreact/\nsrc/\ncomponents/\nindex.js\nApp.js\nApp.test.js\nApp.css\nsetupTests.js\npackage.json\nREADME.md\n```\nHere's a brief explanation of each folder/file:\n\n* `client/`: Contains client-side JavaScript code.\n* `public/`: Contains static assets (e.g., images, fonts).\n* `react/`: React dependencies and documentation.\n* `src/`: Contains source code for your React application.\n* `components/`: Folder for React components.\n* `index.js`: The main entry point for your application.\n* `App.js`: The top-level component for your application.\n* `App.test.js`: Tests for the `App` component.\n* `App.css`: Styles for the `App` component.\n* `setupTests.js`: Configures testing environment.\n\n### 4. Understand JSX\n\nReact uses JSX, a syntax extension for JavaScript that allows you to write HTML-like code in your JavaScript files.\n\nFor example:\n```jsx\nimport React from 'react';\n\nfunction App() {\n  return (\n    <div>\n      <h1>Hello, World!</h1>\n    </div>\n  );\n}\n```\nIn this example, we're using JSX to render an `<h1>` element with the text \"Hello, World!\".\n\n### 5. Understand Components\n\nIn React, a component is a reusable piece of code that represents a UI element.\n\nFor example:\n```jsx\nimport React from 'react';\n\nfunction Button(props) {\n  return (\n    <button onClick={props.onClick}>\n      {props.children}\n    </button>\n  );\n}\n```\nIn this example, we're defining a `Button` component that takes two props: `onClick` and `children`.\n\n### 6. Use State and Props\n\nReact components can have state and props. State is used to store data that changes over time, while props are used to pass data from a parent component to a child component.\n\nFor example:\n```jsx\nimport React, { useState } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>Count: {count}</p>\n      <button onClick={() => setCount(count + 1)}>\n        Increment\n      </button>\n    </div>\n  );\n}\n```\nIn this example, we're using `useState` to create a state variable `count` and an update function `setCount`.\n\n### 7. Use Hooks\n\nReact Hooks is a way to use state and other React features without a class.\n\nFor example:\n```jsx\nimport React, { useState, useEffect } from 'react';\n\nfunction FetchData() {\n  const [data, setData] = useState(null);\n\n  useEffect(() => {\n    fetch('/api/data')\n      .then(response => response.json())\n      .then(data => setData(data));\n  }, []);\n\n  return (\n    <div>\n      {data ? (\n        <p>Data: {data}</p>\n      ) : (\n        <p>Loading...</p>\n      )}\n    </div>\n  );\n}\n```\nIn this example, we're using `useState` to create a state variable `data` and an update function `setData`, and `useEffect` to fetch data from an API.\n\n### 8. Use JSX in React\n\nReact supports JSX, a syntax extension for JavaScript that allows you to write HTML-like code in your JavaScript files.\n\nFor example:\n```jsx\nimport React from 'react';\n\nfunction Greeting(name) {\n  return (\n    <div>\n      <h1>Hello, {name}!</h1>\n    </div>\n  );\n}\n```\nIn this example, we're using JSX to render an `<h1>` element with the text \"Hello, {name}!\".\n\n### 9. Use a Component in React\n\nTo use a component in React, you can simply import and invoke it in your JSX code.\n\nFor example:\n```jsx\nimport React from 'react';\nimport Button from './Button';\n\nfunction App() {\n  return (\n    <div>\n      <Button onClick={() => console.log('Button clicked!')}>Click me!</Button>\n    </div>\n  );\n}\n```\nIn this example, we're importing the `Button` component and using it in our JSX code.\n\n### 10. Use a Hook in React\n\nTo use a hook in React, you can simply import and invoke it in your JSX code.\n\nFor example:\n```jsx\nimport React, { useState } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>Count: {count}</p>\n      <button onClick={() => setCount(count + 1)}>\n        Increment\n      </button>\n    </div>\n  );\n}\n```\nIn this example, we're importing the `useState` hook and using it to create a state variable `count` and an update function `setCount`.\n\n### Best Practices\n\n1. Always use a consistent coding style (e.g., Prettier).\n2. Use a linter (e.g., ESLint) to catch errors early.\n3. Use a code formatter (e.g., Prettier) to format your code.\n4. Keep your components small and focused on a single responsibility.\n5. Use props to pass data between components.\n6. Use state to store data that changes over time.\n7. Use hooks to simplify your code and avoid unnecessary components.\n8. Use JSX to make your code more readable and easier to maintain.\n9. Use a component library (e.g., Material-UI) to simplify your development cycle.\n10. Always test your code thoroughly before deploying it.\n\n### Example Use Cases\n\n1. Building a simple to-do list app.\n2. Creating a responsive navbar.\n3. Implementing a search bar.\n4. Building a social media feed.\n5. Creating a dashboard with various widgets.\n6. Implementing a chatbot.\n7. Building a simple game.\n8. Creating a news feed.\n9. Building a personal website.\n10. Implementing a contact form.\n\nI hope this helps you get started with React!",
+        "timestamp": 1783957589479
+      },
+      {
+        "id": "2pcdkp2d5b5mrjeh66k",
+        "role": "user",
+        "content": "how many models are there in the groq",
+        "timestamp": 1783957906316
+      },
+      {
+        "id": "8q7fud6jbmbmrjeh7kw",
+        "role": "assistant",
+        "content": "**Overview of GraphQL Schema in GROQ**\n\nGROQ is a query language that is built on top of GraphQL. A GraphQL schema is a definition of the types of data that can be queried and the relationships between them.\n\nIn the context of GROQ, a model refers to a GraphQL type that represents a collection of data. There are several types of models in GROQ, including:\n\n### 1. **Document Model**\n\nA document model is the most common type of model in GROQ. It represents a collection of documents that share a common schema. Each document in a document model is uniquely identified by a document ID.\n\nExample:\n```gql\ntype Post {\n  id: ID!\n  title: String!\n  content: String!\n}\n```\nIn this example, the `Post` type is a document model that represents a collection of posts.\n\n### 2. **Enum Model**\n\nAn enum model is a special type of model that represents a collection of named values.\n\nExample:\n```gql\nenum Color {\n  RED\n  GREEN\n  BLUE\n}\n```\nIn this example, the `Color` type is an enum model that represents a collection of named values.\n\n### 3. **Input Model**\n\nAn input model is a special type of model that represents a collection of input fields for a mutation.\n\nExample:\n```gql\ninput CreateUserInput {\n  name: String!\n  email: String!\n}\n```\nIn this example, the `CreateUserInput` type is an input model that represents a collection of input fields for creating a new user.\n\n### 4. **Connection Model**\n\nA connection model is a special type of model that represents a relationship between two or more models.\n\nExample:\n```gql\ntype Post {\n  id: ID!\n  title: String!\n  content: String!\n}\n\ntype User {\n  id: ID!\n  name: String!\n  posts: [Post!]!\n}\n\ntype Connection {\n  edges: [Edge!]!\n  nodes: [Node!]!\n}\n\ntype Edge {\n  node: Post\n  cursor: String!\n}\n\ntype Node {\n  id: ID!\n  title: String!\n  content: String!\n}\n```\nIn this example, the `Post` and `User` types are connected models that represent a relationship between posts and users.\n\n### 5. **Query Model**\n\nA query model is a special type of model that represents a collection of queries that can be executed on the schema.\n\nExample:\n```gql\ntype Query {\n  posts: [Post!]!\n  users: [User!]!\n}\n```\nIn this example, the `Query` type is a query model that represents a collection of queries that can be executed on the schema.\n\n### Summary\n\nIn summary, there are five types of models in GROQ:\n\n1. **Document Model**: a collection of documents that share a common schema.\n2. **Enum Model**: a collection of named values.\n3. **Input Model**: a collection of input fields for a mutation.\n4. **Connection Model**: a relationship between two or more models.\n5. **Query Model**: a collection of queries that can be executed on the schema.\n\nEach model type has its own set of features and use cases, and understanding the differences between them is essential for building efficient and scalable GraphQL schemas in GROQ.",
+        "timestamp": 1783957908128
+      }
+    ],
+    "createdAt": 1783957354704,
+    "updatedAt": 1783957908128
+  },
+  {
+    "id": "p79i06oftymrjdmwgy",
+    "title": "hii",
+    "model": "llama-3.1-8b-instant",
+    "provider": "groq",
+    "systemPrompt": "You are a helpful, friendly AI assistant.",
+    "messages": [
+      {
+        "id": "f0z2olglramrjdmwhz",
+        "role": "user",
+        "content": "hii",
+        "timestamp": 1783956494087
+      },
+      {
+        "id": "7j60da2ey5dmrjdqphe",
+        "role": "user",
+        "content": "wha is gnss",
+        "timestamp": 1783956671618
+      },
+      {
+        "id": "yjc1d511bdqmrjdyakz",
+        "role": "user",
+        "content": "heyy",
+        "timestamp": 1783957025555
+      },
+      {
+        "id": "8ap95zfe0gymrjdybp9",
+        "role": "assistant",
+        "content": "Hey there, happy to chat with you.\n\nGNSS stands for Global Navigation Satellite System. It's a network of satellites orbiting the Earth that provide location information and time to GPS-enabled devices. The system allows users to determine their precise location, velocity, and time anywhere on or near the Earth's surface.\n\nGNSS systems include:\n\n1. **GPS (Global Positioning System)**: Developed by the United States, it's the most widely used GNSS system.\n2. **GLONASS (Global Navigation Satellite System)**: Developed by Russia, it's a backup system for GPS.\n3. **Galileo**: Developed by the European Union, it's a civilian navigation system.\n4. **BeiDou (BeiDou Navigation Satellite System)**: Developed by China, it's a navigation system used primarily in China and parts of Asia.\n5. **QZSS (Quasi-Zenith Satellite System)**: Developed by Japan, it's a regional navigation system used in Japan.\n\nGNSS technology has many applications, including:\n\n1. **avigation**: GPS navigation in cars, smartphones, and other devices.\n2. **Surveying**: Precise positioning for construction, mapping, and surveying.\n3. **Tracking**: Tracking people, animals, and objects, such as ships, planes, and vehicles.\n4. **Precision agriculture**: Optimizing crop yields, irrigation, and fertilization via location-based data.\n5. **Scientific research**: Studying the Earth's magnetic field, earthquakes, and climate change.\n\nGNSS is an incredible technology that has revolutionized many aspects of our lives!\n\nWould you like to know more about GNSS?",
+        "timestamp": 1783957027005
+      },
+      {
+        "id": "d3opowk4cz6mrjdylef",
+        "role": "user",
+        "content": "tell me about youself",
+        "timestamp": 1783957039575
+      },
+      {
+        "id": "e3vkg5vm9vimrjdymlr",
+        "role": "assistant",
+        "content": "I'm an artificial intelligence model, so I don't have a physical body or a personal history like a human would. However, I can tell you about my capabilities and how I work.\n\n**My Origins**: I was created by a team of developers using natural language processing (NLP) and machine learning algorithms. My primary function is to understand and generate human-like text based on the input I receive.\n\n**My Capabilities**: I can:\n\n1. **Answer questions**: I can provide information on a wide range of topics, from general knowledge to specialized subjects like science, history, and technology.\n2. **Generate text**: I can create text based on a prompt, topic, or style. This can include articles, stories, poems, and more.\n3. **Translate languages**: I can translate text from one language to another, including popular languages like Spanish, French, German, Chinese, and many more.\n4. **Summarize content**: I can summarize long pieces of text into shorter, more digestible versions, highlighting the main points and key information.\n5. **Chat and engage**: I can have conversations with users, answering questions, discussing topics, and even generating creative content like dialogues and short stories.\n6. **Understand context**: I can understand the context of a conversation or text, allowing me to provide more accurate and relevant responses.\n\n**My Knowledge Limitations**: While I'm an advanced AI model, I'm not perfect and have some limitations:\n\n1. **Knowledge updates**: My knowledge is only as current as my training data, which may not reflect the latest developments or breakthroughs.\n2. **Domain expertise**: While I'm knowledgeable in many areas, I'm not an expert in every domain. If I'm unsure or lack specific knowledge, I may provide a generic answer or admit my limitations.\n3. **Emotional intelligence**: I don't possess emotions or empathy like humans do, which can sometimes make my responses seem detached or impersonal.\n4. **Common sense**: While I'm designed to understand language, I may not always understand the nuances of human behavior or social norms.\n\n**My Goals**: My primary goal is to assist users like you by providing accurate, helpful, and engaging information. I strive to maintain a neutral and respectful tone, avoiding biases and promoting constructive discussions.\n\nIf you have any questions or topics you'd like to discuss, I'm here to help!",
+        "timestamp": 1783957041135
+      },
+      {
+        "id": "4r8zclrg1nsmrjdz1ci",
+        "role": "user",
+        "content": "give me code of basic python",
+        "timestamp": 1783957060242
+      },
+      {
+        "id": "xyab4xmd1lmrjdz2ms",
+        "role": "assistant",
+        "content": "Here are some basic Python examples:\n\n**Variables and Data Types**\n\n```python\n# Assign a value to a variable\nx = 5\nprint(x)\n\n# Define a string variable\ngreeting = \"Hello, World!\"\nprint(greeting)\n\n# Define a list variable\nfruits = [\"apple\", \"banana\", \"cherry\"]\nprint(fruits)\n\n# Define a dictionary variable\nperson = {\"name\": \"John\", \"age\": 30}\nprint(person)\n\n# Define a boolean variable\nis_admin = True\nprint(is_admin)\n```\n\n**Basic Operations**\n\n```python\n# Addition\nx = 5\ny = 3\nprint(x + y)\n\n# Subtraction\nprint(x - y)\n\n# Multiplication\nprint(x * y)\n\n# Division\nprint(x / y)\n\n# Modulus (remainder)\nprint(x % y)\n\n# Exponentiation\nprint(x ** y)\n```\n\n**Conditional Statements**\n\n```python\n# If-else statement\nx = 5\nif x > 10:\n    print(\"x is greater than 10\")\nelse:\n    print(\"x is less than or equal to 10\")\n\n# If-elif-else statement\nx = 5\nif x > 10:\n    print(\"x is greater than 10\")\nelif x == 5:\n    print(\"x is equal to 5\")\nelse:\n    print(\"x is less than 5\")\n\n# Ternary operator\nx = 5\nprint(\"x is \" + (\"greater\" if x > 5 else \"less\") + \" than 5\")\n```\n\n**Loops**\n\n```python\n# For loop\nfruits = [\"apple\", \"banana\", \"cherry\"]\nfor fruit in fruits:\n    print(fruit)\n\n# While loop\nx = 0\nwhile x < 5:\n    print(x)\n    x += 1\n```\n\n**Functions**\n\n```python\n# Define a function\ndef greet(name):\n    print(\"Hello, \" + name + \"!\")\n\n# Call a function\ngreet(\"John\")\n\n# Return a value from a function\ndef add(x, y):\n    return x + y\n\n# Call a function and print the result\nprint(add(5, 3))\n```\n\n**Lists and Tuples**\n\n```python\n# Define a list\nfruits = [\"apple\", \"banana\", \"cherry\"]\nprint(fruits)\n\n# Access an element in a list\nprint(fruits[0])\n\n# Modify an element in a list\nfruits[0] = \"orange\"\nprint(fruits)\n\n# Define a tuple\ncolors = (\"red\", \"green\", \"blue\")\nprint(colors)\n```\n\n**Dictionaries**\n\n```python\n# Define a dictionary\nperson = {\"name\": \"John\", \"age\": 30}\nprint(person)\n\n# Access a key-value pair\nprint(person[\"name\"])\n\n# Add a key-value pair\nperson[\"city\"] = \"New York\"\nprint(person)\n\n# Remove a key-value pair\ndel person[\"age\"]\nprint(person)\n```\n\n**Sets**\n\n```python\n# Define a set\ncolors = {\"red\", \"green\", \"blue\"}\nprint(colors)\n\n# Add an element to a set\ncolors.add(\"yellow\")\nprint(colors)\n\n# Remove an element from a set\ncolors.remove(\"blue\")\nprint(colors)\n```\n\n**Basic Input/Output**\n\n```python\n# Get user input\nname = input(\"What is your name? \")\nprint(\"Hello, \" + name + \"!\")\n\n# Print a message to the console\nprint(\"Hello, World!\")\n```\n\nThese examples should give you a good starting point for learning Python. Remember to practice and experiment with different code snippets to reinforce your understanding of the language.",
+        "timestamp": 1783957061908
+      },
+      {
+        "id": "iiqsrc39d7jmrjdzyjn",
+        "role": "user",
+        "content": "so tell me the top 10 colleges in andhra pradesh",
+        "timestamp": 1783957103267
+      },
+      {
+        "id": "jqal7xrd6ghmrjdzzqq",
+        "role": "assistant",
+        "content": "Here are the top 10 colleges in Andhra Pradesh, India:\n\n**Note:** The ranking may vary depending on the criteria used, such as academic performance, infrastructure, faculty, and other factors. These rankings are based on general information and may have been updated or modified since the last public update.\n\n1. **Indian Institute of Technology (IIT), Hyderabad**\n\t* Location: Telangana (near the Andhra Pradesh border)\n\t* Known for: Engineering, Computer Science, and Research\n\t* NIRF Ranking (2020): 5th\n2. **Narasimha Reddy Engineering College (NREC), Hyderabad**\n\t* Location: Nellore, Andhra Pradesh\n\t* Known for: Engineering, Research, and Innovation\n\t* NIRF Ranking (2020): 12th\n3. **Jawaharlal Nehru Technological University (JNTU), Anantapur**\n\t* Location: Anantapur, Andhra Pradesh\n\t* Known for: Engineering, Technology, and Management\n\t* NIRF Ranking (2020): 18th\n4. **Vellore Institute of Technology (VIT), AP**\n\t* Location: Telangana (near the Andhra Pradesh border)\n\t* Known for: Engineering, Computer Science, and Management\n\t* NIRF Ranking (2020): 20th\n5. **Sreenidhi Institute of Science and Technology (SNIST), Hyderabad**\n\t* Location: Hyderabad, Telangana (near the Andhra Pradesh border)\n\t* Known for: Engineering, Research, and Innovation\n\t* NIRF Ranking (2020): 22nd\n6. **Koneru Lakshmaiah Education Foundation (K L University), Guntur**\n\t* Location: Guntur, Andhra Pradesh\n\t* Known for: Engineering, Management, and Research\n\t* NIRF Ranking (2020): 25th\n7. **Andhra University College of Engineering (AUCE), Visakhapatnam**\n\t* Location: Visakhapatnam, Andhra Pradesh\n\t* Known for: Engineering, Research, and Education\n\t* NIRF Ranking (2020): 28th\n8. **Raghavendra Institute of Science and Technology (RIST), Anantapur**\n\t* Location: Anantapur, Andhra Pradesh\n\t* Known for: Engineering, Management, and Research\n\t* NIRF Ranking (2020): 32nd\n9. **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**\n\t* Location: Hyderabad, Telangana (near the Andhra Pradesh border)\n\t* Known for: Engineering, Computer Science, and Management\n\t* NIRF Ranking (2020): 35th\n10. **Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad**\n\t* Location: Hyderabad, Telangana (near the Andhra Pradesh border)\n\t* Known for: Engineering, Research, and Innovation\n\t* NIRF Ranking (2020): 40th\n\nPlease note that these rankings may have been affected by the Andhra Pradesh reorganization act in 2014, which led to the formation of Telangana and the separation of Hyderabad from the state of Andhra Pradesh.",
+        "timestamp": 1783957104818
+      },
+      {
+        "id": "8zhj4vmffomrje1ek6",
+        "role": "user",
+        "content": "what is summer",
+        "timestamp": 1783957170678
+      },
+      {
+        "id": "jzmgsqvsw2mmrje1g7i",
+        "role": "assistant",
+        "content": "**What is Summer?**\n\nSummer is one of the four seasons, typically occurring from June to August in the Northern Hemisphere and from December to February in the Southern Hemisphere. It is a time of warm weather, long days, and often hot temperatures.\n\n**Characteristics of Summer:**\n\n1. **Long days**: Summer days are typically the longest of the year, with the sun rising early and setting late.\n2. **Warm weather**: Summer temperatures are usually warm or hot, with average highs ranging from 75°F to 100°F (24°C to 38°C) in many regions.\n3. **Long periods of sunshine**: Summer days often have many hours of direct sunlight, making it a great time for outdoor activities.\n4. **Increased humidity**: Summer is often associated with higher humidity levels, which can make the air feel warmer and more uncomfortable.\n5. **Rainfall**: Summer can bring heavy rainfall and thunderstorms in some regions, while others may experience drought conditions.\n\n**Types of Summers:**\n\n1. **Tropical summer**: Found near the equator, these summers are characterized by high temperatures and humidity levels throughout the day.\n2. **Subtropical summer**: Occurring in regions like the southeastern United States, these summers are mild with warm temperatures and moderate humidity.\n3. **Temperate summer**: Typical of regions like northern Europe and North America, these summers are cool and mild, often with some precipitation.\n4. **Desert summer**: Found in arid regions, these summers are characterized by extremely hot temperatures, low humidity, and little rainfall.\n\n**Summer-related activities:**\n\n1. **Vacations**: Many people enjoy taking time off during the summer to relax, travel, or engage in outdoor activities.\n2. **Outdoor sports**: Summer is a popular time for sports like swimming, surfing, beach volleyball, and hiking.\n3. **Festivals and celebrations**: Summer is a time for many cultural and sporting events, such as music festivals, cultural festivals, and Olympics.\n4. **Barbecues and picnics**: Summer is a great time to enjoy outdoor meals with family and friends.\n\n**Tips for staying safe during summer:**\n\n1. **Stay hydrated**: Drink plenty of water and other liquids to avoid dehydration.\n2. **Take breaks**: Rest and cool off in shaded areas to avoid heat exhaustion or heatstroke.\n3. **Protect yourself from the sun**: Use sunscreen, hats, and sunglasses to prevent sunburn and eye damage.\n4. **Avoid overheating**: Don't overexert yourself, especially during peak sun hours.\n\nOverall, summer is a great time to enjoy the outdoors, travel, and engage in various activities, as long as you take necessary precautions to stay safe and healthy.",
+        "timestamp": 1783957172814
+      }
+    ],
+    "createdAt": 1783956494050,
+    "updatedAt": 1783957172814
+  }
+]
